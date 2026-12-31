@@ -1,6 +1,6 @@
 # AN Arcade
 
-AN Arcade by AN Productions: 19 original free browser mini games, no download, no sign-up.
+AN Arcade by AN Productions: 19 original free browser mini games, no download, no sign-up. Made for players in the United States: American English, instant browser play on phone or computer.
 
 - Homepage: https://an-arcade.pages.dev/
 - Sitemap: https://an-arcade.pages.dev/sitemap.xml
