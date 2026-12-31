@@ -1,2 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://an-arcade.pages.dev/</loc><changefreq>daily</changefreq><priority>1.0</priority></url></urlset>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+<url><loc>https://an-arcade.pages.dev/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>1.0</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/neon-snake/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/brick-breaker/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/sky-hop/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/memory-match/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/aim-rush/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/merge-2048/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/star-catch/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/math-rush/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/reaction-tap/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/color-match/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/whack-mole/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/neon-sequence/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/tic-tac-toe/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/rock-paper-scissors/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/word-scramble/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/neon-dodge/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/tower-stack/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/bubble-pop/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/game/neon-lane-dash/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.8</priority></url>
+<url><loc>https://an-arcade.pages.dev/category/action/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://an-arcade.pages.dev/category/arcade/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://an-arcade.pages.dev/category/brain/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://an-arcade.pages.dev/category/puzzle/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+<url><loc>https://an-arcade.pages.dev/category/skill/</loc><lastmod>2026-12-31</lastmod><changefreq>weekly</changefreq><priority>0.7</priority></url>
+</urlset>

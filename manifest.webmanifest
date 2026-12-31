@@ -1,0 +1,17 @@
+{
+ "name": "AN Arcade",
+ "short_name": "AN Arcade",
+ "description": "19 free browser mini games by AN Productions. No download, no sign-up.",
+ "start_url": "/",
+ "display": "standalone",
+ "background_color": "#040918",
+ "theme_color": "#040918",
+ "icons": [
+  {
+   "src": "/assets/icon-512.png",
+   "sizes": "512x512",
+   "type": "image/png",
+   "purpose": "any"
+  }
+ ]
+}

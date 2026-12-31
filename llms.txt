@@ -1,0 +1,25 @@
+# AN Arcade
+
+AN Arcade by AN Productions: 19 original free browser mini games, no download, no sign-up.
+
+- Homepage: https://an-arcade.pages.dev/
+- Sitemap: https://an-arcade.pages.dev/sitemap.xml
+- Neon Snake: https://an-arcade.pages.dev/game/neon-snake/
+- Brick Breaker: https://an-arcade.pages.dev/game/brick-breaker/
+- Sky Hop: https://an-arcade.pages.dev/game/sky-hop/
+- Memory Match: https://an-arcade.pages.dev/game/memory-match/
+- Aim Rush: https://an-arcade.pages.dev/game/aim-rush/
+- Merge 2048: https://an-arcade.pages.dev/game/merge-2048/
+- Star Catch: https://an-arcade.pages.dev/game/star-catch/
+- Math Rush: https://an-arcade.pages.dev/game/math-rush/
+- Reaction Tap: https://an-arcade.pages.dev/game/reaction-tap/
+- Color Match: https://an-arcade.pages.dev/game/color-match/
+- Whack-a-Mole: https://an-arcade.pages.dev/game/whack-mole/
+- Neon Sequence: https://an-arcade.pages.dev/game/neon-sequence/
+- Tic Tac Toe: https://an-arcade.pages.dev/game/tic-tac-toe/
+- Rock Paper Scissors: https://an-arcade.pages.dev/game/rock-paper-scissors/
+- Word Scramble: https://an-arcade.pages.dev/game/word-scramble/
+- Neon Dodge: https://an-arcade.pages.dev/game/neon-dodge/
+- Tower Stack: https://an-arcade.pages.dev/game/tower-stack/
+- Bubble Pop: https://an-arcade.pages.dev/game/bubble-pop/
+- Neon Lane Dash: https://an-arcade.pages.dev/game/neon-lane-dash/
