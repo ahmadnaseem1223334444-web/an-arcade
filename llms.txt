@@ -1,6 +1,6 @@
 # AN Arcade
 
-AN Arcade by AN Productions: 19 original free browser mini games, no download, no sign-up. Made for players in the United States: American English, instant browser play on phone or computer.
+AN Arcade by AN Productions: 20 original free browser mini games, no download, no sign-up. Made for players in the United States: American English, instant browser play on phone or computer.
 
 - Homepage: https://an-arcade.pages.dev/
 - Sitemap: https://an-arcade.pages.dev/sitemap.xml
@@ -23,3 +23,5 @@ AN Arcade by AN Productions: 19 original free browser mini games, no download, n
 - Tower Stack: https://an-arcade.pages.dev/game/tower-stack/
 - Bubble Pop: https://an-arcade.pages.dev/game/bubble-pop/
 - Neon Lane Dash: https://an-arcade.pages.dev/game/neon-lane-dash/
+
+- Fruit Slice Frenzy: https://an-arcade.pages.dev/game/fruit-slice-frenzy/
