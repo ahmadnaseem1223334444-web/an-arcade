@@ -114,7 +114,7 @@ function dailyGame(){var now=new Date(),start=new Date(now.getFullYear(),0,0);va
 function renderDaily(){var g=dailyGame();
   $("dailyBox").innerHTML=coverArt(g,g.name+" daily challenge artwork","daily-cover")+'<small>🏆 Daily Challenge</small><b>'+g.sym+' '+esc(g.name)+'</b><p>Today\'s challenge: play this game and beat your best score!</p><button class="btn" style="padding:10px 16px" onclick="openGame(\''+g.id+'\')">▶ Play the Challenge</button>';
 }
-function fmtDate(ts){if(!ts)return "";var d=new Date(ts);
+function fmtDate(ts){if(!ts)return "";if(ts<1000000000000)ts=ts*1000;var d=new Date(ts);if(d.getFullYear()<2020)return "";
   return d.toLocaleDateString("en-GB",{day:"numeric",month:"short",year:"numeric"})}
 function renderAchievements(){
   var distinct=Object.keys(state.gamePlays).length;
